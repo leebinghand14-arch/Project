@@ -1,57 +1,75 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#111311">
-  <meta name="description" content="Lee Bing Han is a cybersecurity analyst and threat hunter focused on security operations, threat detection, incident response, and defensive engineering.">
-  <link rel="canonical" href="https://bhan.info/"><link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <meta property="og:type" content="website"><meta property="og:url" content="https://bhan.info/"><meta property="og:title" content="Lee Bing Han — Cybersecurity Analyst &amp; Threat Hunter"><meta property="og:description" content="Security operations, threat detection, and practical defensive engineering.">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#060910">
   <title>Lee Bing Han — Cybersecurity Analyst &amp; Threat Hunter</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css"><script src="script.js" defer></script>
+  <meta name="description" content="Lee Bing Han’s cybersecurity portfolio. Explore my approach to alert triage, threat hunting and detection engineering.">
+  <link rel="canonical" href="https://www.bhan.info/">
+  <link rel="icon" href="favicon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
 </head>
-<body>
-  <a class="skip-link" href="#main">Skip to content</a>
-  <header class="site-header"><div class="header-inner">
-    <a class="wordmark" href="#home" aria-label="Lee Bing Han, home"><span class="wordmark-mark" aria-hidden="true">L<span>.</span></span><span class="wordmark-name">LEE BING HAN</span></a>
-    <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav"><span class="menu-icon" aria-hidden="true"></span><span class="menu-label">Menu</span></button>
-    <nav class="primary-nav" id="primary-nav" aria-label="Main navigation"><a href="#about"><span>01</span> About</a><a href="#focus"><span>02</span> Focus</a><a href="#work"><span>03</span> Selected work</a><a href="#background"><span>04</span> Background</a><a class="nav-contact" href="#contact">Get in touch <span aria-hidden="true">↗</span></a></nav>
-  </div></header>
-  <main id="main">
-    <section class="hero section-shell" id="home" aria-labelledby="hero-title">
-      <div class="hero-copy">
-        <p class="eyebrow"><span class="status-dot" aria-hidden="true"></span> CYBERSECURITY <span class="eyebrow-divider">/</span> DEFENSIVE OPERATIONS</p>
-        <h1 id="hero-title">See the signal.<br><span>Strengthen</span> the response.</h1>
-        <p class="hero-name">Lee Bing Han <span>— Cybersecurity Analyst &amp; Threat Hunter</span></p>
-        <p class="hero-summary">I work at the intersection of security operations and threat detection: investigating activity, understanding how attacks unfold, and turning evidence into clearer defensive action.</p>
-        <div class="hero-actions"><a class="button button-primary" href="#about">Explore my approach <span aria-hidden="true">↓</span></a><a class="text-link" href="#work">Selected work <span aria-hidden="true">↗</span></a></div>
-        <div class="hero-meta"><span>SECURITY OPERATIONS</span><span>THREAT HUNTING</span><span>DETECTION ENGINEERING</span></div>
+<body id="top">
+<header>
+  <div class="wrap bar">
+    <a class="logo" href="#top"><img src="favicon.svg" alt="">bhan<span>.info</span></a>
+    <nav><a href="#focus">Expertise</a><a href="#work">Labs</a><a href="#about">About</a></nav>
+    <a class="outline" href="https://github.com/binghanw24-bot">GitHub ↗</a>
+  </div>
+</header>
+<main>
+  <div class="hero">
+    <div class="wrap stage">
+      <canvas aria-hidden="true"></canvas>
+      <div class="intro">
+        <div class="label">Cybersecurity portfolio</div>
+        <h1>Lee Bing Han<span>.</span></h1>
+        <div class="role">Cybersecurity Analyst <span>&amp;</span> Threat Hunter</div>
+        <p>I investigate suspicious activity, trace how attacks unfold and turn what I learn into better detections.</p>
+        <div class="actions"><a class="primary" href="#work">Explore labs <b>↓</b></a><a class="outline" href="#about">About me</a></div>
       </div>
-      <aside class="signal-card" aria-label="Illustration of a threat hunting investigation">
-        <div class="signal-top"><span class="mono-label">FIELDNOTE 001 <span class="signal-slash">/</span> HUNTING LOOP</span><span class="signal-mark" aria-hidden="true">↗</span></div>
-        <div class="signal-art" aria-hidden="true"><svg viewBox="0 0 520 290">
-          <defs><pattern id="dots" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="1" cy="1" r="1" fill="#a9b09f" opacity=".35"/></pattern><linearGradient id="line" x1="0" x2="1"><stop stop-color="#a8b995" stop-opacity=".22"/><stop offset=".5" stop-color="#bfd1a9" stop-opacity=".8"/><stop offset="1" stop-color="#a8b995" stop-opacity=".22"/></linearGradient></defs>
-          <rect width="520" height="290" fill="url(#dots)"/><path class="diagram-line" d="M76 145H183M337 145H444M260 83V145M260 207V145M183 145H337" fill="none" stroke="url(#line)" stroke-width="1.5" stroke-dasharray="3 7"/><path d="M170 145l9-5v10zM350 145l-9-5v10z" fill="#c2d4ad" opacity=".8"/>
-          <circle cx="260" cy="145" r="50" fill="#20251e" stroke="#94a483" stroke-opacity=".65"/><circle cx="260" cy="145" r="37" fill="none" stroke="#94a483" stroke-opacity=".3"/><circle cx="260" cy="145" r="3" fill="#d5e6c3"/><circle cx="76" cy="145" r="25" fill="#1a1e19" stroke="#69775f"/><circle cx="444" cy="145" r="25" fill="#1a1e19" stroke="#69775f"/><circle cx="260" cy="54" r="21" fill="#1a1e19" stroke="#69775f"/><circle cx="260" cy="236" r="21" fill="#1a1e19" stroke="#69775f"/><circle cx="76" cy="145" r="4" fill="#c2d4ad"/><circle cx="444" cy="145" r="4" fill="#c2d4ad"/><circle cx="260" cy="54" r="3" fill="#c2d4ad"/><circle cx="260" cy="236" r="3" fill="#c2d4ad"/>
-          <text x="76" y="195" text-anchor="middle">EVIDENCE</text><text x="444" y="195" text-anchor="middle">VALIDATE</text><text x="260" y="18" text-anchor="middle">HYPOTHESIS</text><text x="260" y="280" text-anchor="middle">REFINE</text><text x="260" y="151" text-anchor="middle" class="center-label">INVESTIGATE</text>
-        </svg></div>
-        <div class="signal-caption"><span>OBSERVE <i>→</i> TEST <i>→</i> IMPROVE</span><span>FIG. 01</span></div><div class="signal-footer"><span class="signal-ring" aria-hidden="true"></span><span>Evidence first. Context always.</span></div>
-      </aside>
-      <a class="hero-scroll" href="#about"><span></span> SCROLL TO EXPLORE</a>
-    </section>
-    <section class="intro-section section-shell" id="about" aria-labelledby="about-title"><div class="section-heading"><span class="section-index">01 <i>/</i> PROFILE</span><span class="section-rule"></span><span class="section-note">PRACTICAL DEFENSE, BUILT ON CONTEXT</span></div><div class="intro-grid"><h2 id="about-title">Good security starts with <span>understanding what’s actually happening.</span></h2><div class="intro-copy"><p>With an IT foundation and a focus on cyber defense, I’m building capability across security operations, incident response, and threat hunting.</p><p>I’m interested in the work behind a useful detection: knowing the environment, asking a better question of the telemetry, and giving the next analyst something they can act on.</p><a class="arrow-link" href="#focus">Where I focus <span aria-hidden="true">↘</span></a></div></div></section>
-    <section class="focus-section section-shell" id="focus" aria-labelledby="focus-title"><div class="section-heading"><span class="section-index">02 <i>/</i> CAPABILITIES</span><span class="section-rule"></span><span class="section-note">AREAS OF PRACTICE</span></div><div class="focus-header"><h2 id="focus-title">From alert to <span>understanding.</span></h2><p>Connected disciplines that help make security work more useful, from the first signal to a stronger response.</p></div><div class="capability-grid">
-      <article class="capability"><span class="cap-number">01</span><div><h3>Security operations</h3><p>SIEM analysis, alert triage, and keeping investigations grounded in the activity and context that matter.</p><span class="cap-tags">SIEM ANALYSIS <i>·</i> SPLUNK <i>·</i> EDR</span></div><span class="cap-symbol" aria-hidden="true">⌁</span></article>
-      <article class="capability"><span class="cap-number">02</span><div><h3>Threat hunting &amp; intelligence</h3><p>Following investigative leads through telemetry, network evidence, and adversary behavior.</p><span class="cap-tags">THREAT HUNTING <i>·</i> THREAT INTELLIGENCE <i>·</i> WIRESHARK</span></div><span class="cap-symbol" aria-hidden="true">⌖</span></article>
-      <article class="capability"><span class="cap-number">03</span><div><h3>Detection &amp; response</h3><p>Developing practical detection ideas and contributing to incident investigation and response.</p><span class="cap-tags">SIGMA RULES <i>·</i> INCIDENT RESPONSE <i>·</i> DETECTION</span></div><span class="cap-symbol" aria-hidden="true">⤴</span></article>
-      <article class="capability"><span class="cap-number">04</span><div><h3>Cloud &amp; automation</h3><p>Building knowledge in cloud security and security automation as part of a broader defensive practice.</p><span class="cap-tags">CLOUD SECURITY <i>·</i> SECURITY AUTOMATION</span></div><span class="cap-symbol" aria-hidden="true">⌘</span></article>
-    </div></section>
-    <section class="work-section section-shell" id="work" aria-labelledby="work-title"><div class="section-heading"><span class="section-index">03 <i>/</i> SELECTED WORK</span><span class="section-rule"></span><span class="section-note">LAB NOTES &amp; INVESTIGATIONS</span></div><div class="work-heading"><h2 id="work-title">Learning by <span>investigating.</span></h2><p>Hands-on security work, documented as it develops.</p></div><div class="project-grid">
-      <article class="project-card"><div class="project-visual project-visual-soc" aria-hidden="true"><span class="visual-index">LAB / 01</span><div class="telemetry-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="visual-readout"><span>EVENT STREAM</span><span>▰ ▰ ▰ ▱ ▰</span></div></div><div class="project-body"><div class="project-meta"><span>SECURITY OPERATIONS</span><span>01 — 02</span></div><h3>SOC home lab</h3><p>A hands-on SIEM environment for exploring log monitoring and alert analysis, from incoming events to an investigated signal.</p><div class="project-bottom"><span>SIEM <i>·</i> LOG ANALYSIS <i>·</i> ALERT TRIAGE</span><span aria-hidden="true">↗</span></div></div></article>
-      <article class="project-card"><div class="project-visual project-visual-malware" aria-hidden="true"><span class="visual-index">LAB / 02</span><div class="trace-grid"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div><div class="trace-core"><i></i><i></i><i></i></div><div class="visual-readout"><span>ANALYSIS TRACE</span><span>STATIC / DYNAMIC</span></div></div><div class="project-body"><div class="project-meta"><span>MALWARE ANALYSIS</span><span>02 — 02</span></div><h3>Malware investigation</h3><p>A study of static and dynamic investigation techniques, using sandbox analysis to build a clearer picture of sample behavior.</p><div class="project-bottom"><span>STATIC ANALYSIS <i>·</i> DYNAMIC ANALYSIS</span><span aria-hidden="true">↗</span></div></div></article>
-    </div><p class="work-footnote"><span aria-hidden="true">↳</span> Project descriptions are editable starting points; link a write-up or repository when one is ready to share.</p></section>
-    <section class="background-section section-shell" id="background" aria-labelledby="background-title"><div class="section-heading"><span class="section-index">04 <i>/</i> BACKGROUND</span><span class="section-rule"></span><span class="section-note">BUILDING A DEFENSIVE PRACTICE</span></div><div class="background-grid"><div><h2 id="background-title">Grounded in IT.<br><span>Focused on defense.</span></h2><p class="background-copy">An IT background shaped by a clear interest in cybersecurity: how systems are used, how threats leave evidence, and how defenders can respond with care and precision.</p></div><div class="timeline"><div class="timeline-entry"><span class="timeline-mark" aria-hidden="true"></span><div class="timeline-label">FOUNDATION</div><h3>Information technology</h3><p>A broad technical foundation informing how I approach security and system behavior.</p></div><div class="timeline-entry"><span class="timeline-mark" aria-hidden="true"></span><div class="timeline-label">DIRECTION</div><h3>Cyber defense &amp; operations</h3><p>Focused development in security operations, threat hunting, incident response, and detection.</p></div><p class="timeline-note">Specific roles and dates can be added here as they’re ready to share.</p></div></div></section>
-    <section class="contact-section section-shell" id="contact" aria-labelledby="contact-title"><div class="contact-card"><span class="contact-kicker"><span class="status-dot" aria-hidden="true"></span> OPEN TO A GOOD CONVERSATION</span><h2 id="contact-title">Let’s build <span>better defenses.</span></h2><p>Interested in security operations, threat detection, or practical ways to strengthen a team’s defensive work?</p><div class="contact-action"><span class="contact-placeholder">Add a public email or professional profile here.</span><span class="contact-arrow" aria-hidden="true">↗</span></div><div class="contact-orbit orbit-one" aria-hidden="true"></div><div class="contact-orbit orbit-two" aria-hidden="true"></div></div></section>
-  </main>
-  <footer class="site-footer section-shell"><a class="footer-brand" href="#home">LEE BING HAN<span> / CYBERSECURITY</span></a><span class="footer-note">Independent portfolio <i>·</i> <a href="https://bhan.info/">bhan.info</a></span><a class="back-top" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a><span class="footer-copy">© <span id="year">2026</span> Lee Bing Han</span></footer>
+    </div>
+  </div>
+  <section class="wrap" id="focus">
+    <h2>Expertise</h2>
+    <div class="grid">
+      <article>
+        <svg viewBox="0 0 32 32"><path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7Z"/><path d="M9 16h4l2-5 3 10 2-5h3"/></svg>
+        <h3>Security operations</h3>
+        <p>I check alerts against account and endpoint activity to decide what needs an immediate response.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4"/><path d="M16 1v8m0 14v8M1 16h8m14 0h8"/></svg>
+        <h3>Threat hunting</h3>
+        <p>I look for patterns across logs that could point to a compromised account or unusual process activity.</p>
+      </article>
+      <article>
+        <svg viewBox="0 0 32 32"><path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 4l-6 24"/></svg>
+        <h3>Detection engineering</h3>
+        <p>I use investigation findings to refine alert rules and separate suspicious behavior from routine activity.</p>
+      </article>
+    </div>
+  </section>
+  <section class="wrap" id="work">
+    <h2>Lab explorations</h2>
+    <details open>
+      <summary><small>01</small>SOC home lab</summary>
+      <p>Which events explain an alert? In a security monitoring lab, I start with the triggering event, then line up sign-ins and process logs to reconstruct what happened before and after it.</p>
+    </details>
+    <details open>
+      <summary><small>02</small>Malware investigation</summary>
+      <p>What can a file tell us before it runs? I compare clues from static analysis with behavior observed in a sandbox, looking for changes to files, processes and network activity.</p>
+    </details>
+  </section>
+  <section class="wrap" id="about">
+    <h2>About me</h2>
+    <p>My background is in information technology. That shapes the first question I ask during an investigation. What does normal activity look like on this system?</p>
+    <p>I’m especially interested in the handoff between analysts. A useful investigation leaves the next person with a timeline, the evidence behind it and a clear idea of what still needs checking.</p>
+    <a class="link" href="https://github.com/binghanw24-bot">Find me on GitHub ↗</a>
+  </section>
+</main>
+<footer class="wrap">© Lee Bing Han <a href="#top">Back to top ↑</a></footer>
 </body>
 </html>
