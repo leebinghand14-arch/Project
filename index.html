@@ -1,75 +1,102 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#060910">
-  <title>Lee Bing Han — Cybersecurity Analyst &amp; Threat Hunter</title>
-  <meta name="description" content="Lee Bing Han’s cybersecurity portfolio. Explore my approach to alert triage, threat hunting and detection engineering.">
-  <link rel="canonical" href="https://www.bhan.info/">
-  <link rel="icon" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
-  <script defer src="script.js"></script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>BHAN — Custom 3D printing studio preview</title>
+<meta name="description" content="Explore 3D printed objects, compare example materials and plan a custom print. Proposed services and product concepts from BHAN.">
+<link rel="icon" href="assets/favicon.svg">
+<link rel="stylesheet" href="assets/style.css">
+<script defer src="assets/objects.js"></script>
+<script defer src="assets/music.js"></script>
+<script defer src="assets/script.js"></script>
 </head>
-<body id="top">
-<header>
-  <div class="wrap bar">
-    <a class="logo" href="#top"><img src="favicon.svg" alt="">bhan<span>.info</span></a>
-    <nav><a href="#focus">Expertise</a><a href="#work">Labs</a><a href="#about">About</a></nav>
-    <a class="outline" href="https://github.com/leebinghand14-arch">GitHub ↗</a>
-  </div>
-</header>
+<body>
+<svg style="display:none" aria-hidden="true"><defs>
+<symbol id="arrow" viewBox="0 0 24 24"><path d="M3 12h18m-8-8 8 8-8 8"/></symbol>
+<symbol id="pause" viewBox="0 0 24 24"><path stroke-width="4" d="M8 5v14M16 5v14"/></symbol>
+<symbol id="play" viewBox="0 0 24 24"><path fill="currentColor" d="M6 4v16l13-8z"/></symbol>
+</defs></svg>
+<a class="skip" href="#services">Skip the interactive tour</a>
 <main>
-  <div class="hero">
-    <div class="wrap stage">
-      <canvas aria-hidden="true"></canvas>
-      <div class="intro">
-        <div class="label">Cybersecurity portfolio</div>
-        <h1>Lee Bing Han<span>.</span></h1>
-        <div class="role">Cybersecurity Analyst <span>&amp;</span> Threat Hunter</div>
-        <p>I investigate suspicious activity, trace how attacks unfold and turn what I learn into better detections.</p>
-        <div class="actions"><a class="primary" href="#work">Explore labs <b>↓</b></a><a class="outline" href="#about">About me</a></div>
-      </div>
-    </div>
-  </div>
-  <section class="wrap" id="focus">
-    <h2>Expertise</h2>
-    <div class="grid">
-      <article>
-        <svg viewBox="0 0 32 32"><path d="M16 2 28 7v8q0 9-12 15Q4 24 4 15V7Z"/><path d="M9 16h4l2-5 3 10 2-5h3"/></svg>
-        <h3>Security operations</h3>
-        <p>I check alerts against account and endpoint activity to decide what needs an immediate response.</p>
-      </article>
-      <article>
-        <svg viewBox="0 0 32 32"><circle cx="16" cy="16" r="11"/><circle cx="16" cy="16" r="4"/><path d="M16 1v8m0 14v8M1 16h8m14 0h8"/></svg>
-        <h3>Threat hunting</h3>
-        <p>I look for patterns across logs that could point to a compromised account or unusual process activity.</p>
-      </article>
-      <article>
-        <svg viewBox="0 0 32 32"><path d="m10 8-8 8 8 8m12-16 8 8-8 8M19 4l-6 24"/></svg>
-        <h3>Detection engineering</h3>
-        <p>I use investigation findings to refine alert rules and separate suspicious behavior from routine activity.</p>
-      </article>
-    </div>
-  </section>
-  <section class="wrap" id="work">
-    <h2>Lab explorations</h2>
-    <details open>
-      <summary><small>01</small>SOC home lab</summary>
-      <p>Which events explain an alert? In a security monitoring lab, I start with the triggering event, then line up sign-ins and process logs to reconstruct what happened before and after it.</p>
-    </details>
-    <details open>
-      <summary><small>02</small>Malware investigation</summary>
-      <p>What can a file tell us before it runs? I compare clues from static analysis with behavior observed in a sandbox, looking for changes to files, processes and network activity.</p>
-    </details>
-  </section>
-  <section class="wrap" id="about">
-    <h2>About me</h2>
-    <p>My background is in information technology. That shapes the first question I ask during an investigation. What does normal activity look like on this system?</p>
-    <p>I’m especially interested in the handoff between analysts. A useful investigation leaves the next person with a timeline, the evidence behind it and a clear idea of what still needs checking.</p>
-    <a class="link" href="https://github.com/leebinghand14-arch">Find me on GitHub ↗</a>
-  </section>
+<section id="top" aria-label="3D printing service preview">
+<div class="stage">
+<header>
+<a class="logo" href="#top"><img src="assets/favicon.svg" alt="">BHAN</a>
+<nav id="nav"><a href="#services">Services</a><a href="#products">Products</a><a href="#materials">Materials</a></nav>
+<div class="actions">
+<button id="sound" aria-label="Play sound" data-playing="false"><span class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span><span>Play sound</span></button>
+<button class="plan">Plan a print <svg class="up"><use href="#arrow"/></svg></button>
+<button id="menu" aria-controls="nav" aria-expanded="false" aria-label="Menu">☰</button>
+</div>
+</header>
+<div class="hero">
+<div class="copy">
+<small><i class="burst"></i> Custom 3D printing</small>
+<div class="titles">
+<h1>Think it.<br>Print it<span>.</span></h1>
+<h2 hidden>Shape it.<br>Test it<span>.</span></h2>
+<h2 hidden>One idea.<br>Many<span>.</span></h2>
+</div>
+<p id="lead">From custom designs to small batches. Explore what your next 3D print could look like.</p>
+<div class="cta"><a class="primary" href="#products">Explore prints <svg class="down"><use href="#arrow"/></svg></a><a href="#services">Our services <svg class="up"><use href="#arrow"/></svg></a></div>
+</div>
+<div class="art">
+<div class="orbit"></div>
+<div class="shadow"></div>
+<div class="object">
+<img id="fallback" alt="" src="assets/piece0.webp">
+<canvas id="render" width="850" height="850" tabindex="0" role="slider" aria-label="Rotate Loop sculpture" aria-valuemin="0" aria-valuemax="360" aria-valuenow="0" aria-describedby="hint"></canvas>
+</div>
+<button id="rotate"><span aria-hidden="true">↻</span> <span id="hint">Drag to rotate</span></button>
+</div>
+</div>
+<div class="controls">
+<div class="steps"><button aria-label="Previous object" class="round" id="prev"><svg class="left"><use href="#arrow"/></svg></button>
+<button aria-label="Next object" class="round" id="next"><svg><use href="#arrow"/></svg></button>
+<b id="number">01</b><div class="track"><i></i></div>03</div>
+<a class="scroll" href="#services"><svg class="down"><use href="#arrow"/></svg> Scroll to explore</a>
+<div class="caption"><div aria-live="polite"><span>Concept print</span><strong>Loop sculpture</strong></div>
+<button id="motion" class="round" aria-label="Pause motion"><svg><use href="#pause"/></svg></button></div>
+</div>
+</div>
+</section>
+<section class="block" id="services">
+<small><i class="burst"></i> Proposed services</small>
+<h2>What can we make<span>?</span></h2>
+<p>Explore three ways to approach a project. These services are in development. Sizes, lead times and pricing are still to be confirmed.</p>
+<div class="services">
+<article><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M8 62 55 36l37 15-47 25zM8 46l47-26 37 15-47 25zM8 30 55 4l37 15-47 25z"/></svg><h3>Custom prints</h3><p>Imagine a one-off object made from your 3D file. Start with the dimensions, where it will live and the finish you have in mind.</p><button class="plan">Plan a custom print ↗</button></article>
+<article><svg viewBox="0 0 100 80" aria-hidden="true"><ellipse cx="49" cy="40" rx="44" ry="18"/><ellipse cx="49" cy="40" rx="44" ry="18" transform="rotate(50 49 40)"/><ellipse cx="49" cy="40" rx="44" ry="18" transform="rotate(-50 49 40)"/></svg><h3>Prototypes</h3><p>Check the scale of a design in your hand. Identify the shape, clearance or fit you want to test before refining the next version.</p><button class="plan">Plan a prototype ↗</button></article>
+<article><svg viewBox="0 0 100 80" aria-hidden="true"><path d="M6 25h31v50H6zM25 15h31v50H25zM44 5h31v50H44zM63 15h31v50H63z"/></svg><h3>Small batches</h3><p>Picture a coordinated set of gifts or desk accessories. Decide how many pieces you need and what changes between them.</p><button class="plan">Plan a batch ↗</button></article>
+</div>
+</section>
+<section class="block" id="products">
+<small><i class="burst"></i> Product preview</small>
+<h2>Objects in rotation<span>.</span></h2>
+<p>Explore these original concepts in the interactive viewer. Designs and colours are illustrative. Availability has yet to be confirmed.</p>
+<div class="gallery">
+<button data-piece="0"><img src="assets/piece0.webp" alt="Golden ribbed knot"><strong>Loop sculpture ↗</strong><span>Decorative object</span></button>
+<button data-piece="1"><img src="assets/piece1.webp" alt="Blue spiral vessel"><strong>Ripple vase ↗</strong><span>For dried stems</span></button>
+<button data-piece="2"><img src="assets/piece2.webp" alt="Lime fluted container"><strong>Bloom cup ↗</strong><span>Desk organizer</span></button>
+</div>
+</section>
+<section id="materials" class="block">
+<small><i class="burst"></i> Material guide</small><h2>Feel the difference<span>.</span></h2>
+<p>These common 3D printing materials are examples. The studio’s material range, colours and finishes are unconfirmed.</p>
+<details open><summary>PLA <em>Display pieces</em></summary><p>Rigid and suited to fine surface detail. Consider it for decorative sculptures or scale models kept away from heat.</p></details>
+<details><summary>PETG <em>Everyday objects</em></summary><p>A tougher option than typical PLA. Consider it for a desk organizer or a prototype that gets handled often.</p></details>
+<details><summary>TPU <em>Flexible parts</em></summary><p>A flexible material for grips, feet or bumpers. Hardness varies by grade, so describe how much the part should bend.</p></details>
+</section>
 </main>
-<footer class="wrap">© Lee Bing Han <a href="#top">Back to top ↑</a></footer>
-</body>
-</html>
+<footer><a class="logo" href="#top"><img src="assets/favicon.svg" alt="">BHAN</a><span>Studio concept</span><a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="question">
+<form method="dialog"><button class="round" aria-label="Close">×</button></form>
+<small>Project planner</small><h2 id="question">Plan a print.</h2>
+<p>Make a private brief for later. Nothing is sent and no order is placed.</p>
+<label>Project type<select><option>Custom print</option><option>Prototype</option><option>Small batch</option></select></label>
+<label>Object and intended use<textarea rows="3" placeholder="A fluted cup to hold my pens"></textarea></label>
+<label>Size and quantity<input placeholder="About 10 cm tall, 3 pieces"></label>
+<button class="primary" id="save">Save brief (.txt) ↓</button>
+</dialog>
+</body></html>
